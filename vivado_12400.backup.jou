@@ -1,0 +1,36 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sat Mar  7 16:16:49 2026
+# Process ID         : 12400
+# Current directory  : C:/Users/User/Documents/verilog/FA_USING_HA
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent12168 C:\Users\User\Documents\verilog\FA_USING_HA\FA_USING_HA.xpr
+# Log file           : C:/Users/User/Documents/verilog/FA_USING_HA/vivado.log
+# Journal file       : C:/Users/User/Documents/verilog/FA_USING_HA\vivado.jou
+# Running On         : DESKTOP-SF4QRVD
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i5-8365U CPU @ 1.60GHz
+# CPU Frequency      : 1896 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 8459 MB
+# Swap memory        : 1072 MB
+# Total Virtual      : 9532 MB
+# Available Virtual  : 3753 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/User/Documents/verilog/FA_USING_HA/FA_USING_HA.xpr
+launch_simulation
+launch_simulation
+launch_simulation
+set_property top full_adder [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+launch_simulation
+reset_simulation -simset sim_1 -mode behavioral
+launch_simulation
+set_property top full_adder(FA_USING_HA.v) [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+launch_simulation
